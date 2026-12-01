@@ -1,0 +1,53 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Logs
+*.log
+
+# Node / React
+node_modules/
+dist/
+.vite/
+coverage/
+
+# IDE and operating system
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated video and visual assets
+generated_videos/
+generated_assets/
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Storage (preserve directory placeholder)
+storage/*
+!storage/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
